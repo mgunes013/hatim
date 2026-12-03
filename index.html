@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hatim Cüz Takip</title>
+  <meta name="description" content="Hatim, Yasin, Cevşen, Cüz ve Hizbü'l-Hakaik okumalarınızı kolayca takip edin. Tamamen reklamsız.">
+  <meta name="theme-color" content="#008E1F">
+
+  <!-- WhatsApp / Telegram / Twitter önizlemesi -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hatim Cüz Takip">
+  <meta property="og:description" content="Hatim, Yasin, Cevşen, Cüz ve Hizbü'l-Hakaik okumalarınızı kolayca takip edin. Tamamen reklamsız.">
+  <meta property="og:image" content="https://mgunes013.github.io/hatim/icon.png">
+  <meta property="og:url" content="https://mgunes013.github.io/hatim/">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <script>
+    // ---- AYARLAR -----------------------------------------------------------
+    // App Store'a çıkınca Apple ID ile doldur:
+    // 'https://apps.apple.com/app/idXXXXXXXXXX'
+    var APP_STORE_URL = null;
+    var PLAY_URL =
+      'https://play.google.com/store/apps/details?id=com.hatimtakip.hatim_cuz_takip';
+    // ------------------------------------------------------------------------
+
+    var ua = navigator.userAgent || '';
+    var isAndroid = /Android/i.test(ua);
+    // iPadOS kendini Mac olarak tanıtır; dokunmatik ekrandan ayırt edilir.
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+      (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var noRedirect = /[?&]noredirect\b/.test(location.search);
+
+    var target = isAndroid ? PLAY_URL : (isIOS ? APP_STORE_URL : null);
+    if (target && !noRedirect) location.replace(target);
+  </script>
+
+  <style>
+    :root {
+      --bg: #F5F1E8;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --line: #E7E1D3;
+      --green: #008E1F;
+      --green-dark: #006B17;
+      --soon-bg: #FEF9E7;
+      --soon-text: #7A5B00;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0E1512;
+        --card: #16201B;
+        --text: #F1F5F2;
+        --muted: #A7B5AD;
+        --line: #26332C;
+        --soon-bg: #2A2410;
+        --soon-text: #F2D98A;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 32px 24px 24px;
+      text-align: center;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.06);
+    }
+    .icon {
+      width: 112px;
+      height: 112px;
+      border-radius: 26px;
+      display: block;
+      margin: 0 auto 20px;
+      box-shadow: 0 8px 24px rgba(0, 107, 23, 0.25);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+    }
+    .lead {
+      margin: 0 0 6px;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .tag {
+      display: inline-block;
+      margin: 10px 0 24px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(0, 142, 31, 0.1);
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .buttons { display: flex; flex-direction: column; gap: 12px; }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 54px;
+      padding: 12px 20px;
+      border-radius: 16px;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #FFFFFF;
+      background: linear-gradient(135deg, var(--green), var(--green-dark));
+    }
+    .btn svg { width: 20px; height: 20px; flex: none; }
+    .soon {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--soon-bg);
+      color: var(--soon-text);
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+    .redirecting {
+      display: none;
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="icon.png" alt="Hatim Cüz Takip uygulama ikonu" width="112" height="112">
+    <h1>Hatim Cüz Takip</h1>
+    <p class="lead">Hatim, Yasin, Cevşen, Cüz ve Hizbü'l-Hakaik okumalarınızı kolayca takip edin.</p>
+    <span class="tag">Tamamen reklamsız</span>
+
+    <p class="redirecting" id="redirecting">Mağaza açılıyor…</p>
+
+    <div class="buttons">
+      <a class="btn" id="play" href="">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        Google Play'den İndir
+      </a>
+      <a class="btn" id="appstore" href="">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        App Store'dan İndir
+      </a>
+      <div class="soon" id="soon">
+        iPhone ve iPad sürümü çok yakında App Store'da.
+      </div>
+    </div>
+
+    <footer>Hayra vesile olmak için sevdiklerinizle paylaşabilirsiniz.</footer>
+  </main>
+
+  <script>
+    var play = document.getElementById('play');
+    var appStore = document.getElementById('appstore');
+    var soon = document.getElementById('soon');
+
+    play.href = PLAY_URL;
+    if (APP_STORE_URL) {
+      appStore.href = APP_STORE_URL;
+      soon.remove();
+    } else {
+      appStore.remove();
+    }
+    // Telefonda yalnızca o telefonun mağazası; bilgisayarda hepsi.
+    if (isAndroid) {
+      if (soon.parentNode) soon.remove();
+      if (appStore.parentNode) appStore.remove();
+    } else if (isIOS) {
+      play.remove();
+    }
+    if (target && !noRedirect) {
+      document.getElementById('redirecting').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
